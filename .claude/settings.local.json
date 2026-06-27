@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/$ondPlay/Downloads/auked/**)",
+      "Bash(sed -i 's|As envs do gateway PIX \\(DUTTYFY_PIX_URL_ENCRYPTED\\)|As envs \\(ADVANCED_TRACKING_URL\\)|' start.bat)",
+      "Read(//c/Users/**)"
+    ]
+  }
+}
